@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title">
+  <title id="title">Gathering experience placeholder</title>
+  <rect width="320" height="240" rx="24" fill="#f2a100"/>
+  <circle cx="160" cy="120" r="82" fill="#fff8ec"/>
+  <circle cx="160" cy="120" r="62" fill="#12279e"/>
+  <circle cx="160" cy="120" r="44" fill="#8a0f3a"/>
+  <path d="M160 76l12 32 34 12-34 12-12 32-12-32-34-12 34-12z" fill="#fff8ec"/>
+</svg>

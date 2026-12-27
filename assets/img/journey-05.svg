@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title">
+  <title id="title">Future possibilities placeholder</title>
+  <rect width="320" height="240" rx="24" fill="#12279e"/>
+  <path d="M70 170l55-78 42 56 38-42 45 64z" fill="#f2a100"/>
+  <path d="M70 170l55-78 42 56" fill="none" stroke="#fff8ec" stroke-width="12"/>
+  <circle cx="205" cy="106" r="12" fill="#8a0f3a"/>
+</svg>

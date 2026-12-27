@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title">
+  <title id="title">Cafe atmosphere placeholder</title>
+  <rect width="320" height="240" rx="24" fill="#8a0f3a"/>
+  <rect x="62" y="48" width="196" height="144" rx="18" fill="#fff8ec"/>
+  <rect x="82" y="68" width="156" height="104" rx="12" fill="#12279e"/>
+  <circle cx="160" cy="120" r="38" fill="#f2a100"/>
+  <path d="M160 82v76M122 120h76" stroke="#fff8ec" stroke-width="8"/>
+</svg>

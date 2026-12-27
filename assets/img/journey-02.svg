@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title">
+  <title id="title">Familiar flavours placeholder</title>
+  <rect width="320" height="240" rx="24" fill="#fff8ec"/>
+  <circle cx="160" cy="120" r="88" fill="#12279e"/>
+  <circle cx="160" cy="120" r="68" fill="#f2a100"/>
+  <circle cx="160" cy="120" r="48" fill="#8a0f3a"/>
+  <circle cx="160" cy="120" r="22" fill="#fff8ec"/>
+</svg>

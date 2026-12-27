@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title">
+  <title id="title">Street inspiration placeholder</title>
+  <rect width="320" height="240" rx="24" fill="#12279e"/>
+  <circle cx="160" cy="120" r="78" fill="#f2a100"/>
+  <circle cx="160" cy="120" r="58" fill="#fff8ec"/>
+  <path d="M111 127h98v18c0 25-22 45-49 45s-49-20-49-45z" fill="#8a0f3a"/>
+  <circle cx="160" cy="105" r="28" fill="#12279e"/>
+  <path d="M111 127h98" stroke="#f2a100" stroke-width="10"/>
+</svg>

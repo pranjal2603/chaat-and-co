@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title">
+  <title id="title">Tamarind Tango Chutney sample pack illustration</title>
+  <rect width="360" height="360" rx="28" fill="#8a0f3a"/>
+  <path d="M92 48h176l22 262H70z" fill="#f2a100"/>
+  <path d="M108 68h144l17 222H91z" fill="none" stroke="#fff8ec" stroke-width="8"/>
+  <path d="M180 104c-37 47-49 64-49 88a49 49 0 0 0 98 0c0-24-12-41-49-88z" fill="#12279e"/>
+  <path d="M161 196c0 12 8 21 20 24" fill="none" stroke="#fff8ec" stroke-width="8" stroke-linecap="round"/>
+  <text x="180" y="255" text-anchor="middle" fill="#12279e" font-family="Arial,sans-serif" font-size="20" font-weight="700">TAMARIND TANGO</text>
+  <text x="180" y="280" text-anchor="middle" fill="#12279e" font-family="Arial,sans-serif" font-size="15">SAMPLE CHUTNEY</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title">
+  <title id="title">Kaccha Mango Chaat Sprinkle sample pack illustration</title>
+  <rect width="360" height="360" rx="28" fill="#12279e"/>
+  <path d="M92 48h176l22 262H70z" fill="#f2a100"/>
+  <path d="M108 68h144l17 222H91z" fill="none" stroke="#fff8ec" stroke-width="8"/>
+  <path d="M139 161c0-31 22-53 50-53 7-21 41-17 43 7 28 6 36 42 13 59-2 34-32 58-67 51-27-5-44-31-39-64z" fill="#8a0f3a"/>
+  <path d="M185 110c4-17 15-27 30-29" fill="none" stroke="#fff8ec" stroke-width="8" stroke-linecap="round"/>
+  <text x="180" y="246" text-anchor="middle" fill="#12279e" font-family="Arial,sans-serif" font-size="19" font-weight="700">KACCHA MANGO</text>
+  <text x="180" y="273" text-anchor="middle" fill="#12279e" font-family="Arial,sans-serif" font-size="15">SAMPLE SPRINKLE</text>
+</svg>

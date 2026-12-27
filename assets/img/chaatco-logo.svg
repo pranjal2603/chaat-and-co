@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">Chaat and Co logo</title>
+  <desc id="desc">White Chaat and Co name in a blue circle with a turmeric ring</desc>
+  <circle cx="90" cy="90" r="82" fill="#f2a100"/>
+  <circle cx="90" cy="90" r="68" fill="#12279e"/>
+  <circle cx="90" cy="90" r="58" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="90" y="83" text-anchor="middle" fill="#fff" font-family="Georgia, serif" font-size="31" font-weight="700">CHAAT</text>
+  <text x="90" y="116" text-anchor="middle" fill="#fff" font-family="Georgia, serif" font-size="31" font-weight="700">AND CO</text>
+  <circle cx="90" cy="139" r="5" fill="#f2a100"/>
+</svg>

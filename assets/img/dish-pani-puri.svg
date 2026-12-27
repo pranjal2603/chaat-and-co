@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title">
+  <title id="title">Original pani puri illustration placeholder</title>
+  <rect width="320" height="320" rx="28" fill="#f2a100"/>
+  <ellipse cx="160" cy="210" rx="112" ry="58" fill="#fff8ec"/>
+  <g fill="#8a0f3a"><circle cx="92" cy="196" r="34"/><circle cx="160" cy="180" r="34"/><circle cx="228" cy="196" r="34"/></g>
+  <g fill="#12279e"><circle cx="92" cy="196" r="12"/><circle cx="160" cy="180" r="12"/><circle cx="228" cy="196" r="12"/></g>
+  <circle cx="160" cy="70" r="38" fill="#12279e"/>
+</svg>

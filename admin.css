@@ -1,0 +1,351 @@
+
+/* ==========================================================================
+   CHAAT AND CO ADMIN DESIGN SYSTEM
+========================================================================== */
+
+:root {
+    --chaatco-admin-blue: #12279e;
+    --chaatco-admin-deep: #0b1a74;
+    --chaatco-admin-gold: #f2a100;
+    --chaatco-admin-maroon: #8a0f3a;
+    --chaatco-admin-cream: #fff8ec;
+    --chaatco-admin-bg: #f5f6fa;
+    --chaatco-admin-ink: #292d3b;
+    --chaatco-admin-muted: #777e90;
+    --chaatco-admin-border: #e7e9f0;
+    --chaatco-admin-white: #ffffff;
+    --chaatco-admin-radius: 12px;
+}
+
+/* ==========================================================================
+   GLOBAL ADMIN
+========================================================================== */
+
+body.wp-admin {
+    background: var(--chaatco-admin-bg);
+    color: var(--chaatco-admin-ink);
+    font-family: 'Mukta', sans-serif;
+}
+
+body.wp-admin #wpcontent,
+body.wp-admin #wpfooter {
+    font-family: 'Mukta', sans-serif;
+}
+
+body.wp-admin #wpcontent {
+    padding-left: 20px;
+}
+
+body.wp-admin #wpbody-content {
+    padding-bottom: 35px;
+}
+
+body.wp-admin .wrap {
+    margin: 25px 25px 0 5px;
+}
+
+body.wp-admin .wrap > h1,
+body.wp-admin .wrap > h2:first-child {
+    color: var(--chaatco-admin-deep);
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 29px;
+    font-weight: 600;
+    line-height: 1.25;
+    margin-bottom: 18px;
+}
+
+body.wp-admin .wrap > p {
+    color: var(--chaatco-admin-muted);
+    font-size: 14px;
+}
+
+/* ==========================================================================
+   ADMIN TOP BAR
+========================================================================== */
+
+#wpadminbar {
+    background: var(--chaatco-admin-deep);
+}
+
+#wpadminbar .ab-item,
+#wpadminbar a.ab-item {
+    color: #fff;
+}
+
+#wpadminbar .ab-item:hover,
+#wpadminbar a.ab-item:hover {
+    color: var(--chaatco-admin-gold);
+}
+
+/* ==========================================================================
+   ADMIN SIDEBAR
+========================================================================== */
+
+#adminmenuback,
+#adminmenuwrap,
+#adminmenu {
+    background: var(--chaatco-admin-deep);
+}
+
+#adminmenu {
+    padding-top: 12px;
+}
+
+#adminmenu a {
+    color: #dce2ff;
+    font-family: 'Mukta', sans-serif;
+    font-size: 13px;
+    transition: background .2s ease, color .2s ease;
+}
+
+#adminmenu div.wp-menu-image:before {
+    color: #aeb9f0;
+}
+
+#adminmenu li.menu-top:hover > a,
+#adminmenu li.opensub > a.menu-top,
+#adminmenu li > a.menu-top:focus {
+    color: #fff;
+    background: rgba(255, 255, 255, .09);
+}
+
+#adminmenu li:hover div.wp-menu-image:before,
+#adminmenu li.opensub div.wp-menu-image:before {
+    color: var(--chaatco-admin-gold);
+}
+
+#adminmenu li.current > a.menu-top,
+#adminmenu li.wp-has-current-submenu > a.wp-has-current-submenu {
+    color: var(--chaatco-admin-deep);
+    background: var(--chaatco-admin-gold);
+    font-weight: 700;
+}
+
+#adminmenu li.current div.wp-menu-image:before,
+#adminmenu li.wp-has-current-submenu div.wp-menu-image:before {
+    color: var(--chaatco-admin-deep);
+}
+
+#adminmenu .wp-submenu {
+    background: #101e65;
+}
+
+#adminmenu .wp-submenu a {
+    color: #dce2ff;
+}
+
+#adminmenu .wp-submenu a:hover,
+#adminmenu .wp-submenu li.current a {
+    color: var(--chaatco-admin-gold);
+}
+
+#adminmenu .wp-menu-arrow,
+#adminmenu .wp-menu-arrow div {
+    background: var(--chaatco-admin-gold);
+}
+
+#collapse-button {
+    color: #dce2ff;
+}
+
+/* ==========================================================================
+   BUTTONS
+========================================================================== */
+
+body.wp-admin .button,
+body.wp-admin .button-secondary {
+    min-height: 34px;
+    padding: 4px 13px;
+    border: 1px solid #dfe2ec;
+    border-radius: 7px;
+    background: #fff;
+    color: var(--chaatco-admin-deep);
+    font-family: 'Mukta', sans-serif;
+    font-weight: 600;
+    transition: all .2s ease;
+}
+
+body.wp-admin .button:hover,
+body.wp-admin .button-secondary:hover {
+    border-color: var(--chaatco-admin-blue);
+    color: var(--chaatco-admin-blue);
+    background: #f5f7ff;
+}
+
+body.wp-admin .button-primary {
+    border-color: var(--chaatco-admin-blue);
+    border-radius: 7px;
+    background: var(--chaatco-admin-blue);
+    color: #fff;
+    font-family: 'Mukta', sans-serif;
+    font-weight: 700;
+    box-shadow: none;
+}
+
+body.wp-admin .button-primary:hover,
+body.wp-admin .button-primary:focus {
+    border-color: var(--chaatco-admin-deep);
+    background: var(--chaatco-admin-deep);
+    color: #fff;
+}
+
+/* ==========================================================================
+   FORMS AND INPUTS
+========================================================================== */
+
+body.wp-admin input[type="text"],
+body.wp-admin input[type="email"],
+body.wp-admin input[type="url"],
+body.wp-admin input[type="number"],
+body.wp-admin input[type="password"],
+body.wp-admin input[type="search"],
+body.wp-admin select,
+body.wp-admin textarea {
+    max-width: 100%;
+    border: 1px solid #dfe2ec;
+    border-radius: 7px;
+    background: #fff;
+    color: var(--chaatco-admin-ink);
+    font-family: 'Mukta', sans-serif;
+    box-shadow: none;
+}
+
+body.wp-admin input:focus,
+body.wp-admin select:focus,
+body.wp-admin textarea:focus {
+    border-color: var(--chaatco-admin-blue);
+    box-shadow: 0 0 0 2px rgba(18, 39, 158, .10);
+    outline: none;
+}
+
+body.wp-admin label {
+    color: var(--chaatco-admin-ink);
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   TABLES
+========================================================================== */
+
+body.wp-admin .wp-list-table {
+    overflow: hidden;
+    border: 1px solid var(--chaatco-admin-border);
+    border-radius: 10px;
+    background: #fff;
+}
+
+body.wp-admin .wp-list-table thead th,
+body.wp-admin .wp-list-table tfoot th {
+    background: #f8f9fc;
+    color: var(--chaatco-admin-deep);
+    font-weight: 700;
+}
+
+body.wp-admin .wp-list-table td,
+body.wp-admin .wp-list-table th {
+    padding: 12px 10px;
+    border-bottom: 1px solid var(--chaatco-admin-border);
+}
+
+body.wp-admin .wp-list-table tbody tr:hover {
+    background: #fafbff;
+}
+
+body.wp-admin .wp-list-table a {
+    color: var(--chaatco-admin-blue);
+}
+
+body.wp-admin .wp-list-table a:hover {
+    color: var(--chaatco-admin-maroon);
+}
+
+/* ==========================================================================
+   EDIT SCREENS AND META BOXES
+========================================================================== */
+
+body.wp-admin .postbox {
+    border: 1px solid var(--chaatco-admin-border);
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(20, 30, 70, .035);
+}
+
+body.wp-admin .postbox-header {
+    border-bottom: 1px solid var(--chaatco-admin-border);
+}
+
+body.wp-admin .postbox-header h2 {
+    color: var(--chaatco-admin-deep);
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 16px;
+}
+
+body.wp-admin .postbox .inside {
+    padding: 18px;
+}
+
+body.wp-admin #title {
+    min-height: 48px;
+    padding: 8px 13px;
+    border-radius: 8px;
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 21px;
+}
+
+/* ==========================================================================
+   NOTICES
+========================================================================== */
+
+body.wp-admin .notice,
+body.wp-admin div.updated,
+body.wp-admin div.error {
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(20, 30, 70, .035);
+}
+
+body.wp-admin .notice-success {
+    border-left-color: #21865b;
+}
+
+body.wp-admin .notice-warning {
+    border-left-color: var(--chaatco-admin-gold);
+}
+
+/* ==========================================================================
+   PAGINATION AND FILTERS
+========================================================================== */
+
+body.wp-admin .tablenav {
+    margin: 12px 0;
+}
+
+body.wp-admin .tablenav .tablenav-pages a,
+body.wp-admin .tablenav .tablenav-pages span.current {
+    border-radius: 5px;
+}
+
+body.wp-admin .subsubsub a {
+    color: var(--chaatco-admin-blue);
+}
+
+body.wp-admin .subsubsub a.current {
+    color: var(--chaatco-admin-maroon);
+    font-weight: 700;
+}
+
+/* ==========================================================================
+   RESPONSIVE
+========================================================================== */
+
+@media screen and (max-width: 782px) {
+    body.wp-admin #wpcontent {
+        padding-left: 10px;
+    }
+
+    body.wp-admin .wrap {
+        margin: 18px 12px 0 2px;
+    }
+
+    body.wp-admin .wrap > h1 {
+        font-size: 25px;
+    }
+}

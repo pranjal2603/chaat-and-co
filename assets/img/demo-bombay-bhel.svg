@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title">
+  <title id="title">Bombay Bhel Crunch sample pack illustration</title>
+  <rect width="360" height="360" rx="28" fill="#fff8ec"/>
+  <path d="M92 48h176l22 262H70z" fill="#12279e"/>
+  <path d="M108 68h144l17 222H91z" fill="none" stroke="#f2a100" stroke-width="8"/>
+  <circle cx="180" cy="158" r="58" fill="#f2a100"/>
+  <circle cx="156" cy="151" r="12" fill="#8a0f3a"/><circle cx="187" cy="137" r="11" fill="#8a0f3a"/><circle cx="202" cy="171" r="12" fill="#8a0f3a"/><circle cx="163" cy="184" r="10" fill="#8a0f3a"/>
+  <text x="180" y="248" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700">BOMBAY BHEL</text>
+  <text x="180" y="275" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="15">SAMPLE PACK</text>
+</svg>

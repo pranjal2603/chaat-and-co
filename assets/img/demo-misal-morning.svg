@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title">
+  <title id="title">Misal Morning Masala sample pack illustration</title>
+  <rect width="360" height="360" rx="28" fill="#12279e"/>
+  <path d="M92 48h176l22 262H70z" fill="#fff8ec"/>
+  <path d="M108 68h144l17 222H91z" fill="none" stroke="#8a0f3a" stroke-width="8"/>
+  <path d="M124 173c0-40 25-66 56-66s56 26 56 66v26H124z" fill="#8a0f3a"/>
+  <ellipse cx="180" cy="174" rx="56" ry="25" fill="#f2a100"/>
+  <g fill="#fff8ec"><circle cx="158" cy="169" r="7"/><circle cx="184" cy="160" r="7"/><circle cx="202" cy="178" r="6"/></g>
+  <text x="180" y="240" text-anchor="middle" fill="#12279e" font-family="Arial,sans-serif" font-size="20" font-weight="700">MISAL MORNING</text>
+  <text x="180" y="266" text-anchor="middle" fill="#12279e" font-family="Arial,sans-serif" font-size="15">SAMPLE MASALA</text>
+</svg>
