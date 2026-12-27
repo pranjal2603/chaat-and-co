@@ -10,13 +10,13 @@ Text Domain: chaatco
    1. DESIGN TOKENS
    ========================================================================== */
 :root {
-	--blue: #12279e;
-	--blue-deep: #0b1a74;
-	--gold: #f2a100;
-	--red: #c4161c;
-	--maroon: #8a0f3a;
-	--cream: #fff1d9;
-	--ink: #3a2a1a;
+	--blue: #1f2a44;       /* main: hero and large sections */
+--blue-deep: #121a2c;  /* darker shade of the main colour */
+--gold: #ff9f1c;       /* accent: buttons and highlights */
+--red: #c8452d;        /* small details */
+--maroon: #4a2338;     /* franchise section: deep plum */
+--cream: #faf3e6;      /* page background */
+--ink: #25211d;        /* body text */
 	--serif: 'Fraunces', Georgia, serif;
 	--sans: 'Mukta', system-ui, sans-serif;
 	--display: 'Yatra One', 'Mukta', sans-serif;
