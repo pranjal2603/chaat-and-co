@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title">
   <title id="title">Pani Puri Pop Kit sample pack illustration</title>
-  <rect width="360" height="360" rx="28" fill="#f2a100"/>
-  <path d="M92 48h176l22 262H70z" fill="#8a0f3a"/>
+  <rect width="360" height="360" rx="28" fill="#ff9f1c"/>
+  <path d="M92 48h176l22 262H70z" fill="#4a2338"/>
   <path d="M108 68h144l17 222H91z" fill="none" stroke="#fff8ec" stroke-width="8"/>
-  <circle cx="140" cy="150" r="30" fill="#f2a100"/><circle cx="205" cy="140" r="30" fill="#12279e"/><circle cx="176" cy="198" r="30" fill="#f2a100"/>
+  <circle cx="140" cy="150" r="30" fill="#ff9f1c"/><circle cx="205" cy="140" r="30" fill="#1f2a44"/><circle cx="176" cy="198" r="30" fill="#ff9f1c"/>
   <circle cx="140" cy="150" r="8" fill="#fff8ec"/><circle cx="205" cy="140" r="8" fill="#fff8ec"/><circle cx="176" cy="198" r="8" fill="#fff8ec"/>
   <text x="180" y="252" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">PANI PURI POP</text>
   <text x="180" y="277" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="15">SAMPLE KIT</text>

@@ -2,10 +2,10 @@
   <title id="title">Chaat and Co demo pack</title>
   <desc id="desc">Original placeholder illustration of a fictional food pack</desc>
   <rect width="360" height="360" rx="28" fill="#fff8ec"/>
-  <rect x="62" y="42" width="236" height="276" rx="18" fill="#12279e"/>
-  <rect x="78" y="58" width="204" height="244" rx="12" fill="none" stroke="#f2a100" stroke-width="8"/>
-  <circle cx="180" cy="154" r="58" fill="#f2a100"/>
-  <text x="180" y="145" text-anchor="middle" fill="#12279e" font-family="Georgia, serif" font-size="24" font-weight="700">CHAAT</text>
-  <text x="180" y="174" text-anchor="middle" fill="#12279e" font-family="Georgia, serif" font-size="24" font-weight="700">AND CO</text>
+  <rect x="62" y="42" width="236" height="276" rx="18" fill="#1f2a44"/>
+  <rect x="78" y="58" width="204" height="244" rx="12" fill="none" stroke="#ff9f1c" stroke-width="8"/>
+  <circle cx="180" cy="154" r="58" fill="#ff9f1c"/>
+  <text x="180" y="145" text-anchor="middle" fill="#1f2a44" font-family="Georgia, serif" font-size="24" font-weight="700">CHAAT</text>
+  <text x="180" y="174" text-anchor="middle" fill="#1f2a44" font-family="Georgia, serif" font-size="24" font-weight="700">AND CO</text>
   <text x="180" y="254" text-anchor="middle" fill="#fff" font-family="Georgia, serif" font-size="18">DEMO PACK</text>
 </svg>

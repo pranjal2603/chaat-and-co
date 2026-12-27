@@ -293,7 +293,7 @@ function chaatco_overview_page() {
                 overflow: hidden;
                 padding: 38px 42px;
                 border-radius: 12px;
-                background: linear-gradient(120deg, #0b1a74, #12279e);
+                background: linear-gradient(120deg, #121a2c, #1f2a44);
                 color: #fff;
             }
 
@@ -311,7 +311,7 @@ function chaatco_overview_page() {
             }
 
             .chaatco-dash-eyebrow {
-                color: #f2a100;
+                color: #ff9f1c;
                 font-size: 11px;
                 font-weight: 800;
                 letter-spacing: 2px;
@@ -340,7 +340,7 @@ function chaatco_overview_page() {
 
             .chaatco-dash-section h2 {
                 margin-bottom: 16px;
-                color: #12279e;
+                color: #1f2a44;
                 font-size: 18px;
             }
 
@@ -369,7 +369,7 @@ function chaatco_overview_page() {
             .chaatco-stat-number {
                 display: block;
                 margin-top: 12px;
-                color: #12279e;
+                color: #1f2a44;
                 font-size: 32px;
                 font-weight: 800;
                 line-height: 1;
@@ -397,7 +397,7 @@ function chaatco_overview_page() {
 
             .chaatco-action-card h3 {
                 margin: 0 0 9px;
-                color: #12279e;
+                color: #1f2a44;
                 font-size: 16px;
             }
 
@@ -415,13 +415,13 @@ function chaatco_overview_page() {
             }
 
             .chaatco-dashboard .button-primary {
-                border-color: #12279e;
-                background: #12279e;
+                border-color: #1f2a44;
+                background: #1f2a44;
             }
 
             .chaatco-dashboard .button-primary:hover {
-                border-color: #0b1a74;
-                background: #0b1a74;
+                border-color: #121a2c;
+                background: #121a2c;
             }
 
             .chaatco-dash-footer {

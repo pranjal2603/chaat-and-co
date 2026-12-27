@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title">
   <title id="title">Sev Puri Snap Kit sample pack illustration</title>
   <rect width="360" height="360" rx="28" fill="#fff8ec"/>
-  <path d="M92 48h176l22 262H70z" fill="#8a0f3a"/>
-  <path d="M108 68h144l17 222H91z" fill="none" stroke="#f2a100" stroke-width="8"/>
-  <g fill="#f2a100"><circle cx="138" cy="145" r="27"/><circle cx="202" cy="145" r="27"/><circle cx="170" cy="193" r="27"/></g>
-  <g fill="#12279e"><circle cx="138" cy="145" r="9"/><circle cx="202" cy="145" r="9"/><circle cx="170" cy="193" r="9"/></g>
+  <path d="M92 48h176l22 262H70z" fill="#4a2338"/>
+  <path d="M108 68h144l17 222H91z" fill="none" stroke="#ff9f1c" stroke-width="8"/>
+  <g fill="#ff9f1c"><circle cx="138" cy="145" r="27"/><circle cx="202" cy="145" r="27"/><circle cx="170" cy="193" r="27"/></g>
+  <g fill="#1f2a44"><circle cx="138" cy="145" r="9"/><circle cx="202" cy="145" r="9"/><circle cx="170" cy="193" r="9"/></g>
   <text x="180" y="250" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">SEV PURI SNAP</text>
   <text x="180" y="276" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="15">SAMPLE KIT</text>
 </svg>

@@ -80,7 +80,7 @@ $cities   = array( 'Details to be developed' );
 					<path id="hxStampPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/>
 				</defs>
 
-				<circle cx="60" cy="60" r="58" fill="#8a0f3a"/>
+				<circle cx="60" cy="60" r="58" fill="#4a2338"/>
 
 				<g class="hx-stamp-ring">
 					<circle cx="60" cy="60" r="55" fill="none" stroke="#fff" stroke-width="1.2" stroke-dasharray="3 4"/>
@@ -118,7 +118,7 @@ $cities   = array( 'Details to be developed' );
 			</figure>
 
 			<div class="hx-city">
-				<svg viewBox="0 0 24 24" fill="none" stroke="#c4161c" stroke-width="2" aria-hidden="true">
+				<svg viewBox="0 0 24 24" fill="none" stroke="#c8452d" stroke-width="2" aria-hidden="true">
 					<path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/>
 					<circle cx="12" cy="10" r="2.5"/>
 				</svg>

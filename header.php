@@ -3,7 +3,7 @@
 <head>
 <meta charset="<?php bloginfo( 'charset' ); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#12279e">
+<meta name="theme-color" content="#1f2a44">
 <?php if ( is_front_page() ) : ?>
 	<meta name="description" content="<?php echo esc_attr__( 'Chaat and Co is a fictional Indian street-food café concept celebrating desi chaat, bhel and pani puri, made fresh since 2020.', 'chaatco' ); ?>">
 <?php endif; ?>
