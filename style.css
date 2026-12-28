@@ -2,7 +2,7 @@
 Theme Name: Chaat & Co.
 Author: Developer Portfolio
 Description: A modern, responsive WordPress theme for Indian restaurants, cafés and food businesses.
-Version: 1.0.0
+Version: 1.0.1
 Text Domain: chaatco
 */
 
@@ -326,7 +326,7 @@ h1, h2, h3 { margin: 0; font-family: var(--display); font-weight: 400; line-heig
 	overflow: hidden;
 	isolation: isolate;
 	padding: clamp(44px, 7vw, 104px) var(--page-gutter) clamp(56px, 8vw, 112px);
-	background: linear-gradient(165deg, #1b35bd 0%, var(--blue) 42%, var(--blue-deep) 100%);
+	background: linear-gradient(165deg, #2e3d5e 0%, var(--blue) 42%, var(--blue-deep) 100%);
 	color: #fff;
 }
 .hx::before {
@@ -1530,7 +1530,7 @@ h1, h2, h3 { margin: 0; font-family: var(--display); font-weight: 400; line-heig
 	overflow: hidden;
 	isolation: isolate;
 	padding: clamp(44px, 7vw, 100px) 5vw clamp(56px, 8vw, 110px);
-	background: linear-gradient(165deg, #1b35bd 0%, var(--blue) 42%, var(--blue-deep) 100%);
+	background: linear-gradient(165deg, #2e3d5e 0%, var(--blue) 42%, var(--blue-deep) 100%);
 	color: #fff;
 }
 .fp-hero::before {
